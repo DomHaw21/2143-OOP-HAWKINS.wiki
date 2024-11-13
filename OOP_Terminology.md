@@ -1,3 +1,3 @@
 - [Recursion](Recursion)
 - [Pointers](Pointers)
-- [Memoryallocation](Memoryallocation)
+- [Memory allocation](Memory allocation)
