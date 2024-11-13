@@ -1,4 +1,3 @@
-
 ## Definition
 Attributes (also called properties or member variables) represent the state or characteristics of an object in a class. In C++, they are usually private or protected to enforce encapsulation and prevent direct modification from outside the class. Access to attributes is managed through **getter** (accessor) and **setter** (mutator) methods, which control how attributes are retrieved or modified.
 
