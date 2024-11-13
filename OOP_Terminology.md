@@ -21,7 +21,7 @@
 - [Method](Method)
 - [Multiple Inheritance](Multiple-Inheritance)
 - [Multithreading in OOP (time permitting)](Multithreading-in-OOP-(time-permitting))
-- [Object Relationships (Association, Aggregation, Composition)](Object Relationships-(Association,-Aggregation,-Composition))
+- [Object Relationships (Association, Aggregation, Composition)](Object-Relationships-(Association,-Aggregation,-Composition))
 - [Object-Oriented Design Principles](Object-Oriented-Design-Principles)
 - [Operator Overloading](Operator-Overloading)
 - [Overloading](Overloading)
