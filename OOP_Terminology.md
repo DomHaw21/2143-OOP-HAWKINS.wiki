@@ -1,7 +1,7 @@
 - [Abstract Classes and Interfaces](Abstract-Classes-and-Interfaces)
 - [Abstraction](Abstraction)
 - [Access Modifiers (Public, Private, Protected)](Access-Modifiers-(Public,-Private,-Protected))
-- [Attributes / Properties](Attributes-/-Properties)
+- [Attributes](Attributes)
 - [Class Variable](Class-Variable)
 - [Classes and Objects](Classes-and-Objects)
 - [Collections and Iterators](Collections-and-Iterators)
@@ -32,4 +32,3 @@
 - [Testing in OOP (Unit Testing, Test-Driven Development)](Testing-in-OOP-(Unit-Testing,-Test-Driven-Development))
 - [UML Diagrams and Modeling](UML-Diagrams-and-Modeling)
 - [Virtual](Virtual)
-- [Properties](Properties)
