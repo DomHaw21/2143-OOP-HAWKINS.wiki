@@ -1,0 +1,2 @@
+## Definition
+A class is a user-defined data type that encapsulates data and functions into a single unit. An object is an instance of a class that encapsulates data and behaviors related to that data.
