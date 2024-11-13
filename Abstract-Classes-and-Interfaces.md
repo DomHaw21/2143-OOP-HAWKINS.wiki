@@ -1,4 +1,3 @@
-# Abstract Classes and Interfaces
 ## Abstract Classes
 ### Definition
 An abstract class is a class that cannot be instantiated on its own and serves as a blueprint for other classes. It can have a mix of fully implemented methods and pure virtual functions (methods without implementations), which derived classes must override.
