@@ -3,7 +3,4 @@ It is the process of hiding or abstracting away complex details of a system or s
 
 ### Example:
 ```cpp
-int factorial(int n) {
-    if (n <= 1) return 1;
-    return n * factorial(n - 1);
-}
+
