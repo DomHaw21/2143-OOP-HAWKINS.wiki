@@ -2,6 +2,10 @@
 ### Definition
 An abstract class is a class that cannot be instantiated on its own and serves as a blueprint for other classes. It can have a mix of fully implemented methods and pure virtual functions (methods without implementations), which derived classes must override.
 
+## Interfaces
+### Definition
+An interface is a type of abstract class that contains only pure virtual functions, with no data members or implemented functions. It defines a contract that classes must follow, ensuring they provide implementations for all interface functions.
+
 ### Example
 Here’s an example of an abstract class `Animal` that provides a general structure for any animal. The pure virtual function `makeSound()` must be implemented by any derived class.
 
