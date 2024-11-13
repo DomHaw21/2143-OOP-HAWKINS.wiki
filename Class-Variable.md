@@ -1,0 +1,2 @@
+## Definition
+A class variable, also known as a static data member, is a variable that is shared among all instances or objects of a class. Unlike instance variables, which have a separate copy for each object, a class variable has only one copy that is shared by all objects of the class.
