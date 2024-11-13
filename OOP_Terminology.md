@@ -1,2 +1,2 @@
-- [Abstract Classes and Interfaces](Abstract Classes and Interfaces)
+- [Abstract Classes and Interfaces](Abstract-Classes-and-Interfaces)
 - [Abstraction](Abstraction)
