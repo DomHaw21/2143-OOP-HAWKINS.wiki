@@ -5,7 +5,7 @@ Access modifiers control the visibility and accessibility of class members (attr
 - **protected**: Members are accessible within the class itself, in derived (child) classes, but not from outside these classes.
 - **private**: Members are accessible only within the class itself and are hidden from outside code, including derived classes.
 
-## Example
+## Example:
 ```cpp
 #include <iostream>
 using namespace std;
