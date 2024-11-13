@@ -1,7 +1,7 @@
 - [Abstract Classes and Interfaces](Abstract-Classes-and-Interfaces)
 - [Abstraction](Abstraction)
 - [Access Modifiers (Public, Private, Protected)](Access-Modifiers-(Public,-Private,-Protected))
-- [Attributes/Properties](Attributes/Properties)
+- [Attributes / Properties](Attributes-/-Properties)
 - [Class Variable](Class-Variable)
 - [Classes and Objects](Classes-and-Objects)
 - [Collections and Iterators](Collections-and-Iterators)
