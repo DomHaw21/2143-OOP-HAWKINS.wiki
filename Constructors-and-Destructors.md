@@ -6,3 +6,20 @@ A destructor cleans up resources (e.g., deallocating memory, closing file handle
 
 ## Example
 ```cpp
+class Person {
+private:
+    std::string name;
+public:
+    Person(std::string name) : name(name) {
+        std::cout << "Constructor called for " << name << std::endl;
+    }
+
+    ~Person() {
+        std::cout << "Destructor called for " << name << std::endl;
+    }
+};
+
+int main() {
+    Person p("Alice");  // Constructor called here
+    return 0;           // Destructor called when `p` goes out of scope
+}
