@@ -1,4 +1,0 @@
-## Definition
-
-## Example
-```cpp
