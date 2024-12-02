@@ -26,7 +26,7 @@
 - [Operator Overloading](Operator-Overloading)
 - [Overloading](Overloading)
 - [Polymorphism](Polymorphism)
-- [Public/Private/Protected](Public/Private/Protected)
+- [Public/Private/Protected](Public-Private-and-Protected)
 - [SOLID Principles](SOLID-Principles)
 - [Static (Methods and Variables)](Static-(Methods-and-Variables))
 - [Testing in OOP (Unit Testing, Test-Driven Development)](Testing-in-OOP-(Unit-Testing,-Test-Driven-Development))
