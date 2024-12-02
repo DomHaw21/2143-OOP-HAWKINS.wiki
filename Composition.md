@@ -1,5 +1,5 @@
 ## Definition
-composition is an object-oriented programming concept where one class is made up of one or more objects of other classes. It represents a "has-a" relationship, meaning one class contains instances of other classes as member variables.
+Composition is an object-oriented programming concept where one class is made up of one or more objects of other classes. It represents a "has-a" relationship, meaning one class contains instances of other classes as member variables.
 
 ## Example
 ```cpp
