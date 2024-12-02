@@ -10,7 +10,7 @@
 - [Design Patterns](Design-Patterns)
 - [Encapsulation](Encapsulation)
 - [Exception Handling](Exception-Handling)
-- [File I/O in OOP](File-I-"-/-"-O-in-OOP)
+- [File I/O in OOP](File-I/O-in-OOP)
 - [Friends](Friends)
 - [Generics and Templates](Generics-and-Templates)
 - [Inheritance](Inheritance)
