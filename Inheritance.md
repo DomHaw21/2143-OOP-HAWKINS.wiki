@@ -19,14 +19,7 @@ public:
     }
 };
 
-class Pet {
-public:
-    void beFriendly() {
-        cout << "This pet is friendly.\n";
-    }
-};
-
-class Dog : public Animal, public Pet {
+class Dog : public Animal {
 public:
     void bark() {
         cout << "The dog barks.\n";
@@ -35,8 +28,7 @@ public:
 
 int main() {
     Dog myDog;
-    myDog.eat();        // From Animal
-    myDog.beFriendly(); // From Pet
-    myDog.bark();       // From Dog
+    myDog.eat();  // Inherited from Animal
+    myDog.bark(); // Defined in Dog
     return 0;
 }
