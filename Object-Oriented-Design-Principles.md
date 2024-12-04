@@ -7,4 +7,4 @@ Some important principles include:
 - Open/Closed Principle (OCP)
  --> you should be able to add new functionality without altering existing code
 - Interface Segregation Principle (ISP)
- --> Design smaller, specific interfaces rather than one large, general-purpose interface
+ --> design smaller, specific interfaces rather than one large, general-purpose interface
