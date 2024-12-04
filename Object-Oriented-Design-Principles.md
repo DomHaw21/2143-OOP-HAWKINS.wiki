@@ -3,8 +3,8 @@ Object-Oriented Design Principles are a set of best practices and guidelines for
 
 Some important principles include:
 - Single Responsibility Principle (SRP)
-a class should focus on a single functionality or responsibility.
+-- a class should focus on a single functionality or responsibility.
 - Open/Closed Principle (OCP)
- - you should be able to add new functionality without altering existing code
+ -- you should be able to add new functionality without altering existing code
 - Interface Segregation Principle (ISP)
- - Design smaller, specific interfaces rather than one large, general-purpose interface
+ -- Design smaller, specific interfaces rather than one large, general-purpose interface
